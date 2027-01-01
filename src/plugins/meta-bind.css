@@ -1,0 +1,12 @@
+/* * meta bind */
+.meta-bind-plugin-input input[type="number"] {
+  width: 72px;
+  margin-right: 4px;
+  height: 24px;
+  background-color: var(--base-50);
+  border-color: var(--base-50);
+}
+
+.meta-bind-plugin-input input[type="number"]:hover {
+  border-color: var(--base-40);
+}

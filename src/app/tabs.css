@@ -1,0 +1,83 @@
+/** Tabs */
+body {
+  --tab-divider-color: transparent;
+  --tab-width: 200px;
+  --tab-min-width: 92px;
+}
+
+.theme-light {
+  --tab-active-color: var(--base-60);
+  --tab-active-shadow: inset 0 0 0 1px var(--background-modifier-border);
+}
+
+.mod-windows,
+.mod-linux {
+  --frame-left-space: 6px;
+  --frame-right-space: 132px;
+}
+
+body:not(.neo-tabs-off) .workspace-tab-header::after,
+body:not(.neo-tabs-off) .workspace-tab-header::before {
+  display: none;
+}
+
+body:not(.neo-tabs-off) .workspace-tab-header.is-active {
+  background-color: transparent;
+  box-shadow: unset;
+}
+
+body:not(.neo-tabs-off)
+  .mod-root
+  .workspace-tabs:not(.mod-stacked)
+  .workspace-tab-header
+  .workspace-tab-header-inner {
+  padding: 0 6px 0 14px;
+  margin: 1px 0;
+}
+
+body:not(.neo-tabs-off)
+  .workspace-tabs:not(.mod-stacked)
+  .workspace-tab-header.is-active
+  .workspace-tab-header-inner {
+  background-color: var(--tab-active-color);
+  box-shadow: var(--tab-active-shadow);
+}
+
+.mod-left-split .workspace-tab-header,
+.mod-right-split .workspace-tab-header,
+.workspace-tab-header-inner {
+  border-radius: var(--radius-m);
+}
+
+body:not(.neo-tabs-off) .mod-root .workspace-tabs:not(.mod-stacked) .workspace-tab-header,
+body:not(.neo-tabs-off)
+  .mod-root
+  .workspace-tabs:not(.mod-stacked)
+  .workspace-tab-header.is-active {
+  /* padding: 0px 2px 6px; */
+  min-width: var(--tab-min-width);
+}
+
+.mod-root .workspace-tab-header-inner {
+  padding: 0 6px;
+}
+
+.mod-left-split .workspace-tab-header-container-inner,
+.mod-right-split .workspace-tab-header-container-inner {
+  padding: 4px;
+  margin: 0px;
+  gap: 4px;
+}
+
+body:not(.neo-tabs-off) .mod-root .workspace-tab-header-container-inner {
+  margin: 0px 5px;
+  padding: 1px 4px;
+}
+
+/* Changes the resize handles to not overlap the tab area */
+/* from prism theme: https://github.com/damiankorcz/Prism-Theme */
+.workspace-split.mod-vertical > * > .workspace-leaf-resize-handle,
+.workspace-split.mod-left-split > .workspace-leaf-resize-handle,
+.workspace-split.mod-right-split > .workspace-leaf-resize-handle {
+  height: calc(var(--divider-vertical-height) - var(--header-height));
+}

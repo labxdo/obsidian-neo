@@ -1,0 +1,4 @@
+/* Canvas  */
+.canvas-node-container {
+  border: 1.5px solid var(--background-modifier-border-focus);
+}

@@ -1,0 +1,64 @@
+/* Table  */
+body {
+  --table-header-background: var(--background-secondary);
+  --table-header-background-hover: var(--background-secondary);
+  --table-border-width: 1px;
+  --table-border-color: var(--background-modifier-border);
+}
+
+.markdown-source-view.mod-cm6,
+.markdown-preview-view {
+  table {
+    border-collapse: collapse;
+  }
+}
+
+.markdown-preview-view th,
+.markdown-rendered thead > tr > th,
+.table-view-table > thead > tr > th,
+.markdown-source-view.mod-cm6 .dataview.table-view-table thead.table-view-thead tr th {
+  font-size: var(--font-small);
+  font-weight: 600;
+  padding: 10px 16px;
+}
+
+body:is(.table-auto-capitalization) tr th {
+  text-transform: capitalize;
+}
+
+.markdown-preview-view td,
+.markdown-rendered tbody > tr > td {
+  padding: 6px 16px;
+}
+
+.markdown-rendered .table-view-table tbody {
+  font-size: var(--font-small);
+}
+
+.markdown-rendered .table-view-table > tbody > tr:hover {
+  background-color: var(--table-header-background-hover) !important;
+}
+
+.markdown-rendered.mod-cm6:not(.cards) .table-view-table th,
+.markdown-rendered:not(.cards) .table-view-table th {
+  border-bottom: var(--table-border-width) solid var(--table-border-color);
+}
+
+body:not(.no-dv-table-border)
+  :is(.markdown-preview-view, .markdown-source-view):not(.cards)
+  .table-view-table,
+body:not(.no-dv-table-border)
+  :is(.markdown-preview-view, .markdown-source-view):not(.cards)
+  .table-view-table
+  th,
+body:not(.no-dv-table-border)
+  :is(.markdown-preview-view, .markdown-source-view):not(.cards)
+  .table-view-table
+  td {
+  border: var(--table-border-width) solid var(--table-border-color);
+}
+
+.table-100.markdown-rendered table,
+.table-100.markdown-source-view.mod-cm6 .cm-table-widget table {
+  width: 100%;
+}

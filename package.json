@@ -1,0 +1,9 @@
+{
+  "name": "obsidian-neo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node --env-file-if-exists=.env build.js",
+    "dev": "node --env-file-if-exists=.env build.js --watch"
+  }
+}

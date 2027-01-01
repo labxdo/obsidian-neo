@@ -1,0 +1,10 @@
+/* Tags */
+body {
+  --tag-padding-x: var(--size-2-3);
+  --tag-radius: var(--radius-m);
+  --tag-background: var(--background-primary-alt);
+}
+
+.is-mobile.theme-dark {
+  --tag-background: var(--background-primary-alt);
+}

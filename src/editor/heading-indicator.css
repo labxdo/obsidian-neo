@@ -1,0 +1,45 @@
+/* Heading level Indicator */
+body:not(.is-mobile):not(.heading-indicator-off) .is-live-preview .collapse-indicator::before {
+  content: var(--heading-indicator);
+  color: var(--text-faint);
+  background-color: var(--background-primary);
+  font-size: 0.7rem;
+  position: absolute;
+  font-weight: 600;
+  left: -22px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+body:not(.is-mobile) .is-live-preview .HyperMD-header-1:hover {
+  --heading-indicator: "H1";
+}
+
+body:not(.is-mobile) .is-live-preview .HyperMD-header-2:hover {
+  --heading-indicator: "H2";
+}
+
+body:not(.is-mobile) .is-live-preview .HyperMD-header-3:hover {
+  --heading-indicator: "H3";
+}
+
+body:not(.is-mobile) .is-live-preview .HyperMD-header-4:hover {
+  --heading-indicator: "H4";
+}
+
+body:not(.is-mobile) .is-live-preview .HyperMD-header-5:hover {
+  --heading-indicator: "H5";
+}
+
+body:not(.is-mobile) .is-live-preview .HyperMD-header-6:hover {
+  --heading-indicator: "H6";
+}
+
+/* Make room for heading indicator */
+body:not(.is-mobile):not(.heading-indicator-off)
+  .view-content
+  > .markdown-source-view.mod-cm6
+  > .cm-editor
+  > .cm-scroller {
+  padding-left: 56px;
+}

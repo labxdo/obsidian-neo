@@ -1,0 +1,5 @@
+/* Frontmatter */
+.cm-hmd-frontmatter.cm-atom,
+.cm-hmd-frontmatter.cm-meta {
+  color: var(--text-faint);
+}

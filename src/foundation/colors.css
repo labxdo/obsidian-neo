@@ -1,0 +1,54 @@
+/* * Colors */
+.theme-dark,
+.theme-light {
+  --base-hue: 230;
+
+  --accent-h: 250;
+  --accent-s: 80%;
+  --accent-l: 75%;
+
+  --text-normal: var(--base-15);
+  --text-muted: var(--base-20);
+  --text-faint: var(--base-35);
+  --bold-color: var(--base-10);
+
+  --background-primary: var(--base-60);
+  --background-primary-alt: var(--base-55);
+  --background-secondary: var(--base-55);
+  --background-secondary-alt: var(--base-55);
+
+  --code-background: var(--background-secondary);
+  --code-normal: var(--text-normal);
+  --code-comment: var(--text-faint);
+  --code-important: var(--color-red);
+  --code-value: var(--color-cyan);
+  --code-tag: var(--color-yellow);
+  --code-string: var(--color-green);
+  --code-punctuation: var(--color-pink);
+  --code-function: var(--color-cyan);
+  --code-keyword: var(--color-purple);
+  --code-operator: var(--color-orange);
+  --code-property: var(--color-blue);
+
+  --inline-title-color: var(--base-05);
+  --tab-active-color: var(--base-45);
+
+  --prompt-border-width: 1px;
+  --prompt-border-color: var(--base-50);
+
+  --indentation-guide-color: var(--base-45);
+  --indentation-guide-color-active: var(--base-35);
+
+  --modal-border-width: 1px;
+  --modal-border-color: var(--base-45);
+
+  --ribbon-background: var(--background-secondary);
+  --ribbon-background-collapsed: var(--background-secondary);
+
+  --interactive-accent-hsl: var(--color-accent-hsl);
+  --interactive-accent: var(--color-accent-1);
+  --interactive-accent-hover: var(--color-accent-2);
+
+  --hr-color: hsla(var(--accent-h), 50%, 75%, 0.1);
+  --list-marker-color: var(--base-30);
+}

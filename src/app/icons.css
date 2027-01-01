@@ -1,0 +1,87 @@
+/* * Icons */
+body {
+  --icon-color: var(--text-muted);
+  --icon-color-hover: var(--text-muted);
+  --icon-color-active: var(--text-accent);
+  --icon-color-focused: var(--text-normal);
+
+  --clickable-icon-radius: 6px;
+  --ribbon-padding: 8px 0px;
+  --ribbon-width: 40px;
+}
+
+.workspace-tab-header-inner-icon {
+  align-items: center;
+  justify-content: center;
+}
+
+.workspace-tab-header-tab-list,
+.workspace-tab-header-new-tab {
+  padding-top: 4px;
+}
+
+.sidebar-toggle-button {
+  padding: 4px;
+}
+
+.mod-left-split .workspace-tab-header .workspace-tab-header-inner,
+.mod-right-split .workspace-tab-header .workspace-tab-header-inner,
+.clickable-icon.nav-action-button,
+.clickable-icon.side-dock-ribbon-action,
+.sidebar-toggle-button .clickable-icon,
+.workspace-tab-header-new-tab .clickable-icon,
+.workspace-tab-header-tab-list .clickable-icon {
+  padding: 6px;
+  height: 32px;
+  width: 32px;
+}
+
+/* Pin icon */
+.mod-root .workspace-tab-header.is-active .workspace-tab-header-status-icon.mod-pinned:hover {
+  color: var(--text-normal);
+  background-color: transparent;
+}
+
+.is-mobile .clickable-icon.nav-action-button,
+.is-mobile .clickable-icon.side-dock-ribbon-action,
+.is-mobile .sidebar-toggle-button .clickable-icon {
+  padding: var(--size-2-2);
+}
+
+body:not(.is-mobile) .mod-left-split .workspace-tab-header-inner-icon .svg-icon,
+body:not(.is-mobile) .mod-right-split .workspace-tab-header-inner-icon .svg-icon,
+body:not(.is-mobile) .clickable-icon.side-dock-ribbon-action .svg-icon,
+body:not(.is-mobile) .clickable-icon.nav-action-button .svg-icon,
+body:not(.is-mobile) .sidebar-toggle-button .clickable-icon .svg-icon,
+body:not(.is-mobile) .workspace-tab-header-new-tab .clickable-icon .svg-icon,
+body:not(.is-mobile) .workspace-tab-header-tab-list .clickable-icon .svg-icon {
+  /* --icon-l: 20px; */
+  --icon-size: var(--icon-l);
+}
+
+.workspace-tab-header-status-icon,
+.mod-root .workspace-tab-header-status-icon,
+.mod-root .workspace-tab-header-inner-icon {
+  --icon-size: var(--icon-s);
+}
+
+.titlebar .workspace-tab-header-tab-list,
+.titlebar .workspace-tab-header-new-tab,
+.mod-root .workspace-tab-header-tab-list,
+.mod-root .workspace-tab-header-new-tab {
+  display: unset;
+}
+
+.side-dock-settings,
+.side-dock-actions {
+  gap: 0;
+}
+
+/* Change Mobile icon colors */
+.workspace-drawer,
+body.is-mobile .clickable-icon,
+body.is-tablet .clickable-icon {
+  --interactive-accent: var(--text-muted);
+  --icon-color: var(--text-muted);
+  --icon-color-hover: var(--text-normal);
+}

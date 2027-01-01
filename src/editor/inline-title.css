@@ -1,0 +1,4 @@
+/* Document title */
+.inline-title:not([data-level]) {
+  width: 100%;
+}

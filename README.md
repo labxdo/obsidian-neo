@@ -86,6 +86,15 @@ Neo offers a variety of alternate checkbox types to help you highlight different
 - [Inter](https://fonts.google.com/specimen/Inter) for interface and text fonts.
 - [Fira Code](https://fonts.google.com/specimen/Fira+Code) for monospace font.
 
+## Development
+
+`theme.css` is generated from the files in `src/`, so edit those instead. They are joined in the order listed in `build.js`, and later files override earlier ones.
+
+1. Copy `.env.example` to `.env` and set the path to the theme folder in your vault.
+2. Run `npm run dev`. Each save rebuilds the theme and updates it in the vault.
+
+Commit `theme.css` along with your changes. To release, update `version` in `manifest.json` and push a tag with the same version.
+
 ## Disclaimer
 
 Please note that this theme is designed for my personal use of Obsidian. Therefore, it is not tested for all use cases.

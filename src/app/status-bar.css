@@ -1,0 +1,38 @@
+/* * Status bar */
+body {
+  --status-bar-background: var(--background-secondary);
+  --status-bar-border-width: 1px 0 0 0px;
+  --status-bar-radius: 0;
+  --status-bar-height: 24px;
+}
+
+.status-bar {
+  padding: 0 16px;
+  width: 100%;
+  height: var(--status-bar-height);
+  flex-direction: row-reverse;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  overflow: hidden;
+}
+
+.status-bar-item {
+  flex-shrink: 0;
+  order: 3;
+}
+
+.status-bar-item.plugin-backlink {
+  order: 2;
+}
+
+.status-bar-item.plugin-properties {
+  order: 1;
+}
+
+body:not(.is-mobile) .workspace {
+  padding-bottom: var(--status-bar-height);
+}
+
+.mod-root .workspace-tab-container {
+  padding-bottom: 0;
+}

@@ -1,0 +1,51 @@
+/* Heading Colors */
+body {
+  --h1-color: hsl(var(--accent-h), 52%, 72%);
+  --h2-color: hsl(var(--accent-h), 52%, 68%);
+  --h3-color: hsl(var(--accent-h), 52%, 64%);
+  --h4-color: hsl(var(--accent-h), 50%, 60%);
+  --h5-color: hsl(var(--accent-h), 40%, 52%);
+  --h6-color: hsl(var(--accent-h), 38%, 46%);
+}
+
+body.headings-color-white {
+  --h1-color: initial;
+  --h2-color: initial;
+  --h3-color: initial;
+  --h4-color: initial;
+  --h5-color: initial;
+  --h6-color: initial;
+}
+
+body.headings-color-colorful {
+  --h1-color: hsl(
+    mod(var(--accent-h, 0), 360),
+    min(var(--accent-s), 72%),
+    min(var(--accent-l), 72%)
+  );
+  --h2-color: hsl(
+    mod(calc(var(--accent-h, 0) - 30), 360),
+    min(var(--accent-s), 66%),
+    min(var(--accent-l), 64%)
+  );
+  --h3-color: hsl(
+    mod(calc(var(--accent-h, 0) - 60), 360),
+    min(var(--accent-s), 52%),
+    min(var(--accent-l), 62%)
+  );
+  --h4-color: hsl(
+    mod(calc(var(--accent-h, 0) - 90), 360),
+    min(var(--accent-s), 50%),
+    min(var(--accent-l), 60%)
+  );
+  --h5-color: hsl(
+    mod(calc(var(--accent-h, 0) - 120), 360),
+    min(var(--accent-s), 50%),
+    min(var(--accent-l), 64%)
+  );
+  --h6-color: hsl(
+    mod(calc(var(--accent-h, 0) - 150), 360),
+    min(var(--accent-s), 48%),
+    min(var(--accent-l), 62%)
+  );
+}

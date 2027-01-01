@@ -1,0 +1,16 @@
+/* * Hover editor */
+.popover.hover-editor .popover-titlebar {
+  --he-title-bar-active-bg: var(--interactive-accent);
+  --he-title-bar-active-pinned-bg: var(--interactive-accent);
+  --he-title-bar-inactive-bg: var(--base-45);
+  --he-title-bar-inactive-pinned-bg: var(--base-45);
+
+  --he-title-bar-active-fg: var(--base-05);
+  --he-title-bar-active-action: var(--base-05);
+  --he-title-bar-inactive-fg: var(--text-normal);
+  --he-title-bar-inactive-action: var(--text-normal);
+}
+
+.popover.hover-editor.is-active .popover-titlebar {
+  --he-title-bar-inactive-action: var(--base-05);
+}

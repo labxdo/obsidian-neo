@@ -1,0 +1,23 @@
+/* * Cursor */
+body {
+  --cursor: pointer;
+  --cursor-link: pointer;
+}
+
+select,
+.dropdown,
+.view-header-breadcrumb,
+.workspace-tab-header,
+input[type="checkbox"] {
+  cursor: var(--cursor);
+}
+
+/* reset cursor for window buttons */
+body .titlebar-button-container {
+  --cursor: default;
+}
+
+/* windows buttons */
+.titlebar-button-container .titlebar-button:hover {
+  color: var(--base-05);
+}
