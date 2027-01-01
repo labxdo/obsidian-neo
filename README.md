@@ -30,7 +30,7 @@
 - [Tasks](https://github.com/obsidian-tasks-group/obsidian-tasks)
 - [Kanban](https://github.com/mgmeyers/obsidian-kanban)
 - [Style settings](https://github.com/mgmeyers/obsidian-style-settings)
-- [Calendar](https://github.com/liamcain/obsidian-calendar-plugin)
+- [Journals](https://github.com/srg-kostyrko/obsidian-journal)
 - [Hover editor](https://github.com/nothingislost/obsidian-hover-editor)
 
 ## Alternate checkboxes

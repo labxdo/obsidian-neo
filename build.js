@@ -30,6 +30,7 @@ const FILES = [
   "editor/callouts.css",
   "editor/frontmatter.css",
   "editor/checkboxes.css",
+  "plugins/journals.css",
   "plugins/kanban.css",
   "plugins/hover-editor.css",
   "plugins/meta-bind.css",

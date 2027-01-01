@@ -1323,6 +1323,76 @@ body:not(.disable-alternative-checkboxes) {
   }
 }
 
+/* * Journals */
+body {
+  --journal-saved-cell-heading-weight: var(--font-semibold);
+  --journal-saved-cell-date-size: var(--font-ui-small);
+  --journal-saved-cell-weekday-size: var(--font-ui-smaller);
+  --journal-saved-cell-weekday-color: var(--base-30);
+  --journal-saved-cell-week-number-size: var(--font-ui-smaller);
+  --journal-saved-cell-week-number-color: var(--base-30);
+  --journal-saved-cell-selected-color: var(--text-faint);
+  --journal-saved-cell-selected-ring-width: 1px;
+  --journal-saved-cell-selected-ring-width-narrow: 1px;
+  --journal-saved-cell-selected-strength-narrow: 0;
+}
+
+.notes-month-view__weekday,
+.notes-week-view__weekday {
+  padding-block-end: var(--size-4-1);
+}
+
+.journal-view-root .jv-period-group > button {
+  --icon-color: var(--text-normal);
+  font-size: var(--font-ui-medium);
+  font-weight: var(--font-semibold);
+}
+
+.journal-view-root .jv-period-group > .jv-period-inert {
+  opacity: 1;
+}
+
+.notes-calendar-cell,
+.notes-calendar-band {
+  --radius-s: var(--radius-m);
+}
+
+@media (hover: hover) {
+  .notes-calendar-cell:not([data-inactive]):hover {
+    background-color: var(--background-modifier-hover);
+  }
+}
+
+.notes-calendar-cell[data-outside] {
+  --text-muted: var(--base-30);
+}
+
+.notes-calendar-cell[data-active] .notes-calendar-cell__layer[data-layer="selected-ring"] {
+  box-shadow: none;
+}
+
+.notes-calendar-cell .shape-decoration {
+  scale: 0.75;
+}
+
+.notes-calendar-cell[data-active] :is(.shape-circle, .shape-square) {
+  background-color: currentColor;
+}
+
+.notes-calendar-cell .place-center_bottom .shape-decoration {
+  transform-origin: bottom;
+  translate: 0 1px;
+}
+
+.journal-timeline-code-block .journal-timeline .timeline-quarter,
+.journal-timeline-code-block .journal-timeline .timeline-calendar {
+  --line-color: var(--background-modifier-border);
+}
+
+.journal-view-root .journal-view-divider[role="separator"] {
+  border-bottom-color: var(--background-modifier-border);
+}
+
 /* * Kanban */
 /* from things theme: https://github.com/colineckert/obsidian-things */
 body:not(.no-kanban-styles) .kanban-plugin {
