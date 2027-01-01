@@ -1,19 +1,19 @@
 /* Callout */
 body {
-  --callout-default: var(--color-purple-rgb);
-  --callout-bug: var(--color-red-rgb);
-  --callout-error: var(--color-red-rgb);
-  --callout-example: var(--color-purple-rgb);
-  --callout-fail: var(--color-red-rgb);
-  --callout-important: var(--color-cyan-rgb);
-  --callout-info: var(--color-blue-rgb);
-  --callout-question: var(--color-yellow-rgb);
-  --callout-success: var(--color-green-rgb);
-  --callout-summary: var(--color-cyan-rgb);
-  --callout-tip: var(--color-cyan-rgb);
-  --callout-todo: var(--color-blue-rgb);
-  --callout-warning: var(--color-orange-rgb);
-  --callout-quote: var(--color-muted-rgb);
+  --callout-default: var(--color-purple);
+  --callout-bug: var(--color-red);
+  --callout-error: var(--color-red);
+  --callout-example: var(--color-purple);
+  --callout-fail: var(--color-red);
+  --callout-important: var(--color-cyan);
+  --callout-info: var(--color-blue);
+  --callout-question: var(--color-yellow);
+  --callout-success: var(--color-green);
+  --callout-summary: var(--color-cyan);
+  --callout-tip: var(--color-cyan);
+  --callout-todo: var(--color-blue);
+  --callout-warning: var(--color-orange);
+  --callout-quote: var(--color-muted);
 
   --callout-padding: var(--size-4-4) var(--size-4-4) var(--size-4-4) var(--size-4-6);
   --callout-border-width: 1px;
@@ -28,10 +28,6 @@ body {
   background-color: color-mix(in srgb, var(--callout-color) 7%, transparent);
 }
 
-.callout-title {
-  gap: var(--size-4-2);
-}
-
 .callout p {
   margin-bottom: 4px;
 }
@@ -39,9 +35,4 @@ body {
 /*  embeded callouts horizontal margin  */
 .markdown-embed-content .markdown-preview-view .callout {
   margin: 0.7rem 0;
-}
-
-.callout-fold,
-.callout-icon {
-  margin-top: 0px;
 }
