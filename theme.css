@@ -483,7 +483,8 @@ body:not(.neo-tabs-off) .workspace-tabs:not(.mod-stacked) {
   --tab-inner-background-active: var(--tab-active-color);
 }
 
-body:not(.neo-tabs-off) .workspace-tab-header.is-active {
+body:not(.neo-tabs-off) .workspace-tab-header.is-active,
+body:not(.neo-tabs-off) .workspace-tab-header-container .workspace-tab-header:hover {
   box-shadow: unset;
 }
 
@@ -516,9 +517,9 @@ body:not(.neo-tabs-off)
   padding: 0 6px;
 }
 
-.mod-left-split .workspace-tab-header-container-inner,
-.mod-right-split .workspace-tab-header-container-inner {
-  padding: 4px;
+.mod-left-split .workspace-tab-header-container .workspace-tab-header-container-inner,
+.mod-right-split .workspace-tab-header-container .workspace-tab-header-container-inner {
+  padding: 3px 4px 4px;
   margin: 0px;
   gap: 4px;
 }
