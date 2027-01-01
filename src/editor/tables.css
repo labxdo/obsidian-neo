@@ -2,8 +2,8 @@
 body {
   --table-header-background: var(--background-secondary);
   --table-header-background-hover: var(--background-secondary);
-  --table-border-width: 1px;
-  --table-border-color: var(--background-modifier-border);
+  --table-header-size: var(--font-small);
+  --table-header-weight: 600;
 }
 
 .markdown-source-view.mod-cm6,
@@ -17,8 +17,8 @@ body {
 .markdown-rendered thead > tr > th,
 .table-view-table > thead > tr > th,
 .markdown-source-view.mod-cm6 .dataview.table-view-table thead.table-view-thead tr th {
-  font-size: var(--font-small);
-  font-weight: 600;
+  font-size: var(--table-header-size);
+  font-weight: var(--table-header-weight);
   padding: 10px 16px;
 }
 
@@ -35,8 +35,9 @@ body:is(.table-auto-capitalization) tr th {
   font-size: var(--font-small);
 }
 
-.markdown-rendered .table-view-table > tbody > tr:hover {
-  background-color: var(--table-header-background-hover) !important;
+.markdown-rendered .table-view-table {
+  --table-row-background-hover: var(--table-header-background-hover);
+  --table-row-alt-background-hover: var(--table-header-background-hover);
 }
 
 .markdown-rendered.mod-cm6:not(.cards) .table-view-table th,

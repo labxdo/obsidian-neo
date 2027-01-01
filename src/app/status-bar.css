@@ -1,6 +1,5 @@
 /* * Status bar */
 body {
-  --status-bar-background: var(--background-secondary);
   --status-bar-border-width: 1px 0 0 0px;
   --status-bar-radius: 0;
   --status-bar-height: 24px;

@@ -83,7 +83,6 @@ body:not(.disable-alternative-checkboxes) {
   li[data-task="w"] > input:checked,
   li[data-task="w"] > p > input:checked {
     --checkbox-marker-color: transparent;
-    --checkbox-position: 50% 50%;
     --checklist-done-color: var(--text-normal);
 
     color: transparent;

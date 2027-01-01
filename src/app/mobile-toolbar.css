@@ -2,7 +2,3 @@
 .mobile-toolbar-options-container {
   --mobile-toolbar-height: 40px;
 }
-
-.mobile-toolbar-option {
-  --at-button-height: 40px;
-}

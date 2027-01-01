@@ -1,10 +1,5 @@
 /* * Icons */
 body {
-  --icon-color: var(--text-muted);
-  --icon-color-hover: var(--text-muted);
-  --icon-color-active: var(--text-accent);
-  --icon-color-focused: var(--text-normal);
-
   --clickable-icon-radius: 6px;
   --ribbon-padding: 8px 0px;
   --ribbon-width: 40px;

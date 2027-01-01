@@ -1,7 +1,7 @@
 /** Tabs */
 body {
   --tab-divider-color: transparent;
-  --tab-width: 200px;
+  --tab-radius: var(--radius-m);
   --tab-min-width: 92px;
 }
 
@@ -21,8 +21,15 @@ body:not(.neo-tabs-off) .workspace-tab-header::before {
   display: none;
 }
 
+body:not(.neo-tabs-off) {
+  --tab-background-active: transparent;
+}
+
+body:not(.neo-tabs-off) .workspace-tabs:not(.mod-stacked) {
+  --tab-inner-background-active: var(--tab-active-color);
+}
+
 body:not(.neo-tabs-off) .workspace-tab-header.is-active {
-  background-color: transparent;
   box-shadow: unset;
 }
 
@@ -39,14 +46,7 @@ body:not(.neo-tabs-off)
   .workspace-tabs:not(.mod-stacked)
   .workspace-tab-header.is-active
   .workspace-tab-header-inner {
-  background-color: var(--tab-active-color);
   box-shadow: var(--tab-active-shadow);
-}
-
-.mod-left-split .workspace-tab-header,
-.mod-right-split .workspace-tab-header,
-.workspace-tab-header-inner {
-  border-radius: var(--radius-m);
 }
 
 body:not(.neo-tabs-off) .mod-root .workspace-tabs:not(.mod-stacked) .workspace-tab-header,
@@ -75,9 +75,6 @@ body:not(.neo-tabs-off) .mod-root .workspace-tab-header-container-inner {
 }
 
 /* Changes the resize handles to not overlap the tab area */
-/* from prism theme: https://github.com/damiankorcz/Prism-Theme */
-.workspace-split.mod-vertical > * > .workspace-leaf-resize-handle,
-.workspace-split.mod-left-split > .workspace-leaf-resize-handle,
-.workspace-split.mod-right-split > .workspace-leaf-resize-handle {
-  height: calc(var(--divider-vertical-height) - var(--header-height));
+.is-hidden-frameless:not(.is-mobile) {
+  --divider-vertical-height: calc(100% - var(--header-height));
 }

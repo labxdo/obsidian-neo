@@ -1,7 +1,6 @@
 /* * Cursor */
 body {
   --cursor: pointer;
-  --cursor-link: pointer;
 }
 
 select,

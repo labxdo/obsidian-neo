@@ -1,13 +1,4 @@
-.menu {
-  background-color: var(--base-50);
-  border-color: var(--base-50);
-}
-
 /* prompt */
-.prompt {
-  background-color: var(--base-50);
-}
-
 .prompt-instructions {
   padding: var(--size-4-3);
   border-top: 1px solid var(--base-45);
@@ -19,8 +10,6 @@
   padding: 10px 16px;
 }
 .notice-container .notice {
-  background-color: var(--base-50);
-  color: var(--text-normal);
   margin-bottom: 8px;
 }
 

@@ -33,11 +33,18 @@
   --inline-title-color: var(--base-05);
   --tab-active-color: var(--base-45);
 
+  --menu-background: var(--base-50);
+  --menu-border-color: var(--base-50);
+
+  --prompt-background: var(--base-50);
   --prompt-border-width: 1px;
   --prompt-border-color: var(--base-50);
 
   --indentation-guide-color: var(--base-45);
   --indentation-guide-color-active: var(--base-35);
+
+  --notice-background: var(--base-50);
+  --notice-color: var(--text-normal);
 
   --modal-border-width: 1px;
   --modal-border-color: var(--base-45);

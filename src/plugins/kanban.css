@@ -44,7 +44,7 @@ body:not(.no-kanban-styles) .kanban-plugin__board {
     var(--dot-color) var(--dot-size),
     transparent var(--dot-size)
   );
-  border-top: var(--thin-border);
+  border-top: none;
   background-size: var(--dot-spacing) var(--dot-spacing);
   background-attachment: local;
 }
@@ -88,7 +88,7 @@ body:not(.no-kanban-styles):not(.is-mobile) .kanban-plugin__grow-wrap > textarea
 
 body:not(.no-kanban-styles) .kanban-plugin__item-input-actions button,
 body:not(.no-kanban-styles) .kanban-plugin__lane-input-actions button {
-  font-size: var(--font-adaptive-small);
+  font-size: inherit;
 }
 
 .kanban-plugin__lane-header-wrapper .kanban-plugin__grow-wrap > textarea,
