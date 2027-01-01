@@ -55,7 +55,7 @@ body:not(.neo-tabs-off)
   .mod-root
   .workspace-tabs:not(.mod-stacked)
   .workspace-tab-header.is-active {
-  /* padding: 0px 2px 6px; */
+  padding-inline: 2px;
   min-width: var(--tab-min-width);
 }
 
