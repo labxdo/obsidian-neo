@@ -8,4 +8,6 @@ An Obsidian theme, published in the community directory.
 - Options in `src/settings.css` are read by the Style Settings plugin. Their `id` and `value` are class names used across `src/` and saved in users' settings, so renaming one resets it for them.
 - Prefer overriding Obsidian's own CSS variables to adding selectors, they survive app updates better.
 - Check visual changes in both light and dark, and the Midnight dark variant when colors change.
+- Look at the result in the running app, computed styles alone miss hover states and pseudo-elements. `obsidian dev:screenshot path=<file>` captures the window (take it twice, the first can be a stale frame), `obsidian dev:debug on` then `obsidian dev:cdp method=Input.dispatchMouseEvent` hovers an element, and `obsidian eval` reads the DOM.
+- When a style stops applying after an Obsidian update, compare it with the app's own rule: `obsidian dev:css selector=<css>`. Obsidian often raises specificity or renames a variable.
 - Keep the credit comments that link to other themes.
