@@ -1,6 +1,6 @@
 /* Dataview horizontal scroll */
 .block-language-dataviewjs {
-  overflow-x: scroll;
+  overflow-x: auto;
 }
 
 /* Dataview inline fields */

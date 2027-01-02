@@ -801,7 +801,7 @@ body {
 .markdown-source-view.mod-cm6 .dataview.table-view-table thead.table-view-thead tr th {
   font-size: var(--table-header-size);
   font-weight: var(--table-header-weight);
-  padding: 10px 16px;
+  padding: 7px 16px;
 }
 
 body:is(.table-auto-capitalization) tr th {
@@ -813,8 +813,12 @@ body:is(.table-auto-capitalization) tr th {
   padding: 6px 16px;
 }
 
-.markdown-rendered .table-view-table tbody {
-  font-size: var(--font-small);
+.markdown-source-view.mod-cm6 .cm-table-widget .table-cell-wrapper {
+  padding: 6px 16px;
+}
+
+.markdown-source-view.mod-cm6 .cm-table-widget th .table-cell-wrapper {
+  padding-block: 7px;
 }
 
 .markdown-rendered .table-view-table {
@@ -822,7 +826,6 @@ body:is(.table-auto-capitalization) tr th {
   --table-row-alt-background-hover: var(--table-header-background-hover);
 }
 
-.markdown-rendered.mod-cm6:not(.cards) .table-view-table th,
 .markdown-rendered:not(.cards) .table-view-table th {
   border-bottom: var(--table-border-width) solid var(--table-border-color);
 }
@@ -848,7 +851,7 @@ body:not(.no-dv-table-border)
 
 /* Dataview horizontal scroll */
 .block-language-dataviewjs {
-  overflow-x: scroll;
+  overflow-x: auto;
 }
 
 /* Dataview inline fields */
