@@ -14,6 +14,5 @@
 }
 
 .modal {
-  padding: var(--size-4-8);
-  padding-bottom: var(--size-4-6);
+  padding: var(--size-4-8) var(--size-4-8) var(--size-4-6);
 }

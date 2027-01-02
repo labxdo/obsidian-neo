@@ -242,26 +242,19 @@ body.headings-color-colorful {
   --base-55: hsl(var(--base-hue), var(--base-sat, 12%), 12%);
   --base-60: hsl(var(--base-hue), var(--base-sat, 16%), 9%);
 
-  --color-black: rgb(14 19 25);
-  --color-white: rgb(230 230 230);
   --color-muted: rgb(139 148 158);
   --color-cyan: rgb(82 183 213);
   --color-blue: rgb(122 176 247);
   --color-pink: rgb(255 151 207);
-  --color-teal: rgb(62 180 191);
   --color-green: rgb(34 208 162);
   --color-yellow: rgb(230 232 118);
   --color-orange: rgb(237 139 79);
   --color-red: rgb(219 75 75);
   --color-purple: rgb(149, 128, 255);
 
-  --color-black-rgb: 14, 19, 25;
-  --color-white-rgb: 230, 230, 230;
-  --color-muted-rgb: 139, 148, 158;
   --color-cyan-rgb: 82, 183, 213;
   --color-blue-rgb: 122, 162, 247;
   --color-pink-rgb: 250, 153, 205;
-  --color-teal-rgb: 62, 180, 191;
   --color-green-rgb: 34, 208, 162;
   --color-yellow-rgb: 224, 222, 113;
   --color-orange-rgb: 237, 139, 79;
@@ -322,33 +315,24 @@ body.headings-color-colorful {
   --base-55: hsl(var(--base-hue), var(--base-sat, 25%), 96%);
   --base-60: hsl(var(--base-hue), var(--base-sat, 15%), 98%);
 
-  --color-black: rgb(15, 20, 26);
-  --color-white: rgb(222, 222, 222);
   --color-muted: rgb(138, 147, 158);
   --color-cyan: rgb(61 155 184);
   --color-blue: rgb(86 128 219);
   --color-pink: rgb(212, 73, 147);
-  --color-teal: rgb(44, 174, 186);
   --color-green: rgb(14, 192, 67);
   --color-yellow: rgb(229, 199, 0);
   --color-orange: rgb(248, 119, 33);
   --color-red: rgb(250, 55, 62);
   --color-purple: rgb(111, 85, 241);
 
-  --color-black-rgb: 15, 20, 26;
-  --color-white-rgb: 222, 222, 222;
-  --color-muted-rgb: 138, 147, 158;
   --color-cyan-rgb: 61, 155, 184;
   --color-blue-rgb: 86, 128, 219;
   --color-pink-rgb: 212, 73, 147;
-  --color-teal-rgb: 44, 174, 186;
   --color-green-rgb: 14, 192, 67;
   --color-yellow-rgb: 229, 199, 0;
   --color-orange-rgb: 248, 119, 33;
   --color-red-rgb: 250, 55, 62;
   --color-purple-rgb: 111, 85, 241;
-
-  --inline-title-color: var(--base-05);
 
   --text-accent: hsl(var(--accent-h), 85%, 65%);
   --text-accent-hover: hsl(var(--accent-h), 60%, 45%);
@@ -408,8 +392,7 @@ body {
 }
 
 .modal {
-  padding: var(--size-4-8);
-  padding-bottom: var(--size-4-6);
+  padding: var(--size-4-8) var(--size-4-8) var(--size-4-6);
 }
 
 /* * Cursor */
@@ -438,6 +421,8 @@ body .titlebar-button-container {
 /* new tab image*/
 /* from border theme: https://github.com/Akifyss/obsidian-border */
 .workspace-leaf-content[data-type="empty"] .empty-state::before {
+  --empty-state-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' fill='none' viewBox='0 0 80 80'%3E%3Cpath fill='%23000' fill-opacity='.1' fill-rule='evenodd' d='M41.025 44.046c-1.565-4.198-2.066-7.455-1.95-10.13.126-2.9.975-5.058 1.89-6.923.243-.495.485-.96.717-1.406.66-1.27 1.243-2.393 1.57-3.657.398-1.537.4-3.279-.519-5.633a3.2 3.2 0 0 0-3.486.523l-9.875 8.884a3.2 3.2 0 0 0-1.023 1.9c-.118.78-.259 1.752-.404 2.757-.25 1.72-.512 3.537-.7 4.67 2.313 1.47 5.437 3.94 7.093 7.98q.34.829.589 1.74c2.033-.46 4.085-.765 6.098-.705m1.587.128c.957.129 1.901.355 2.827.701 3.307 1.238 6.25 3.964 8.665 8.966l.08-.12a140 140 0 0 0 4.196-6.627 1.62 1.62 0 0 0-.122-1.797c-1.03-1.364-3-4.138-4.074-6.706-1.104-2.64-1.269-6.74-1.278-8.736a3.4 3.4 0 0 0-.714-2.097l-7.383-9.38a9.2 9.2 0 0 1-.165 3.912c-.371 1.437-1.062 2.763-1.744 4.075a60 60 0 0 0-.644 1.26c-.87 1.771-1.631 3.728-1.745 6.353-.111 2.562.393 5.815 2.101 10.196m4.66 19.708c2.13.59 4.273-1.12 4.567-3.31.218-1.618.633-3.462 1.408-5.16-2.394-5.402-5.261-8.05-8.312-9.19-2.97-1.112-6.244-.85-9.698-.068.666 3.863.018 8.748-3 14.906q.238.054.483.072l4.844.367c2.362.182 4.92.956 7.328 1.684.816.246 1.613.488 2.38.7Zm-16.329-3.449c3.777-7.702 3.612-13.101 2.065-16.876-1.404-3.426-3.996-5.637-6.134-7.054-.91 2.125-5.19 11.535-5.19 11.535a3.2 3.2 0 0 0 .622 3.535l8.348 8.597q.137.141.29.263Z' clip-rule='evenodd'/%3E%3C/svg%3E");
+
   content: "";
   width: 100%;
   height: 30%;
@@ -445,11 +430,11 @@ body .titlebar-button-container {
   -webkit-mask-size: contain;
   -webkit-mask-position: center;
   -webkit-mask-repeat: no-repeat;
-  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' fill='none' viewBox='0 0 80 80'%3E%3Cpath fill='%23000' fill-opacity='.1' fill-rule='evenodd' d='M41.025 44.046c-1.565-4.198-2.066-7.455-1.95-10.13.126-2.9.975-5.058 1.89-6.923.243-.495.485-.96.717-1.406.66-1.27 1.243-2.393 1.57-3.657.398-1.537.4-3.279-.519-5.633a3.2 3.2 0 0 0-3.486.523l-9.875 8.884a3.2 3.2 0 0 0-1.023 1.9c-.118.78-.259 1.752-.404 2.757-.25 1.72-.512 3.537-.7 4.67 2.313 1.47 5.437 3.94 7.093 7.98q.34.829.589 1.74c2.033-.46 4.085-.765 6.098-.705m1.587.128c.957.129 1.901.355 2.827.701 3.307 1.238 6.25 3.964 8.665 8.966l.08-.12a140 140 0 0 0 4.196-6.627 1.62 1.62 0 0 0-.122-1.797c-1.03-1.364-3-4.138-4.074-6.706-1.104-2.64-1.269-6.74-1.278-8.736a3.4 3.4 0 0 0-.714-2.097l-7.383-9.38a9.2 9.2 0 0 1-.165 3.912c-.371 1.437-1.062 2.763-1.744 4.075a60 60 0 0 0-.644 1.26c-.87 1.771-1.631 3.728-1.745 6.353-.111 2.562.393 5.815 2.101 10.196m4.66 19.708c2.13.59 4.273-1.12 4.567-3.31.218-1.618.633-3.462 1.408-5.16-2.394-5.402-5.261-8.05-8.312-9.19-2.97-1.112-6.244-.85-9.698-.068.666 3.863.018 8.748-3 14.906q.238.054.483.072l4.844.367c2.362.182 4.92.956 7.328 1.684.816.246 1.613.488 2.38.7Zm-16.329-3.449c3.777-7.702 3.612-13.101 2.065-16.876-1.404-3.426-3.996-5.637-6.134-7.054-.91 2.125-5.19 11.535-5.19 11.535a3.2 3.2 0 0 0 .622 3.535l8.348 8.597q.137.141.29.263Z' clip-rule='evenodd'/%3E%3C/svg%3E");
+  -webkit-mask-image: var(--empty-state-image);
   mask-size: contain;
   mask-position: center;
   mask-repeat: no-repeat;
-  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' fill='none' viewBox='0 0 80 80'%3E%3Cpath fill='%23000' fill-opacity='.1' fill-rule='evenodd' d='M41.025 44.046c-1.565-4.198-2.066-7.455-1.95-10.13.126-2.9.975-5.058 1.89-6.923.243-.495.485-.96.717-1.406.66-1.27 1.243-2.393 1.57-3.657.398-1.537.4-3.279-.519-5.633a3.2 3.2 0 0 0-3.486.523l-9.875 8.884a3.2 3.2 0 0 0-1.023 1.9c-.118.78-.259 1.752-.404 2.757-.25 1.72-.512 3.537-.7 4.67 2.313 1.47 5.437 3.94 7.093 7.98q.34.829.589 1.74c2.033-.46 4.085-.765 6.098-.705m1.587.128c.957.129 1.901.355 2.827.701 3.307 1.238 6.25 3.964 8.665 8.966l.08-.12a140 140 0 0 0 4.196-6.627 1.62 1.62 0 0 0-.122-1.797c-1.03-1.364-3-4.138-4.074-6.706-1.104-2.64-1.269-6.74-1.278-8.736a3.4 3.4 0 0 0-.714-2.097l-7.383-9.38a9.2 9.2 0 0 1-.165 3.912c-.371 1.437-1.062 2.763-1.744 4.075a60 60 0 0 0-.644 1.26c-.87 1.771-1.631 3.728-1.745 6.353-.111 2.562.393 5.815 2.101 10.196m4.66 19.708c2.13.59 4.273-1.12 4.567-3.31.218-1.618.633-3.462 1.408-5.16-2.394-5.402-5.261-8.05-8.312-9.19-2.97-1.112-6.244-.85-9.698-.068.666 3.863.018 8.748-3 14.906q.238.054.483.072l4.844.367c2.362.182 4.92.956 7.328 1.684.816.246 1.613.488 2.38.7Zm-16.329-3.449c3.777-7.702 3.612-13.101 2.065-16.876-1.404-3.426-3.996-5.637-6.134-7.054-.91 2.125-5.19 11.535-5.19 11.535a3.2 3.2 0 0 0 .622 3.535l8.348 8.597q.137.141.29.263Z' clip-rule='evenodd'/%3E%3C/svg%3E");
+  mask-image: var(--empty-state-image);
 }
 
 /** Tabs */
@@ -592,7 +577,6 @@ body:not(.is-mobile) .clickable-icon.nav-action-button .svg-icon,
 body:not(.is-mobile) .sidebar-toggle-button .clickable-icon .svg-icon,
 body:not(.is-mobile) .workspace-tab-header-new-tab .clickable-icon .svg-icon,
 body:not(.is-mobile) .workspace-tab-header-tab-list .clickable-icon .svg-icon {
-  /* --icon-l: 20px; */
   --icon-size: var(--icon-l);
 }
 
@@ -963,93 +947,49 @@ body {
 
 /* Alternative checkboxes */
 body:not(.disable-alternative-checkboxes) {
-  input[data-task='"']:checked,
-  li[data-task='"'] > input:checked,
-  li[data-task='"'] > p > input:checked,
-  input[data-task="-"]:checked,
-  li[data-task="-"] > input:checked,
-  li[data-task="-"] > p > input:checked,
-  input[data-task="!"]:checked,
-  li[data-task="!"] > input:checked,
-  li[data-task="!"] > p > input:checked,
-  input[data-task="?"]:checked,
-  li[data-task="?"] > input:checked,
-  li[data-task="?"] > p > input:checked,
-  input[data-task="“"]:checked,
-  li[data-task="“"] > input:checked,
-  li[data-task="“"] > p > input:checked,
-  input[data-task="*"]:checked,
-  li[data-task="*"] > input:checked,
-  li[data-task="*"] > p > input:checked,
-  input[data-task="/"]:checked,
-  li[data-task="/"] > input:checked,
-  li[data-task="/"] > p > input:checked,
-  input[data-task="<"]:checked,
-  li[data-task="<"] > input:checked,
-  li[data-task="<"] > p > input:checked,
-  input[data-task=">"]:checked,
-  li[data-task=">"] > input:checked,
-  li[data-task=">"] > p > input:checked,
-  input[data-task="b"]:checked,
-  li[data-task="b"] > input:checked,
-  li[data-task="b"] > p > input:checked,
-  input[data-task="c"]:checked,
-  li[data-task="c"] > input:checked,
-  li[data-task="c"] > p > input:checked,
-  input[data-task="d"]:checked,
-  li[data-task="d"] > input:checked,
-  li[data-task="d"] > p > input:checked,
-  input[data-task="f"]:checked,
-  li[data-task="f"] > input:checked,
-  li[data-task="f"] > p > input:checked,
-  input[data-task="i"]:checked,
-  li[data-task="i"] > input:checked,
-  li[data-task="i"] > p > input:checked,
-  input[data-task="I"]:checked,
-  li[data-task="I"] > input:checked,
-  li[data-task="I"] > p > input:checked,
-  input[data-task="k"]:checked,
-  li[data-task="k"] > input:checked,
-  li[data-task="k"] > p > input:checked,
-  input[data-task="l"]:checked,
-  li[data-task="l"] > input:checked,
-  li[data-task="l"] > p > input:checked,
-  input[data-task="n"]:checked,
-  li[data-task="n"] > input:checked,
-  li[data-task="n"] > p > input:checked,
-  input[data-task="p"]:checked,
-  li[data-task="p"] > input:checked,
-  li[data-task="p"] > p > input:checked,
-  input[data-task="S"]:checked,
-  li[data-task="S"] > input:checked,
-  li[data-task="S"] > p > input:checked,
-  input[data-task="u"]:checked,
-  li[data-task="u"] > input:checked,
-  li[data-task="u"] > p > input:checked,
-  input[data-task="="]:checked,
-  li[data-task="="] > input:checked,
-  li[data-task="="] > p > input:checked,
-  input[data-task="+"]:checked,
-  li[data-task="+"] > input:checked,
-  li[data-task="+"] > p > input:checked,
-  input[data-task="w"]:checked,
-  li[data-task="w"] > input:checked,
-  li[data-task="w"] > p > input:checked {
-    --checkbox-marker-color: transparent;
-    --checklist-done-color: var(--text-normal);
+  :is(
+    [data-task='"'],
+    [data-task="-"],
+    [data-task="!"],
+    [data-task="?"],
+    [data-task="“"],
+    [data-task="*"],
+    [data-task="/"],
+    [data-task="<"],
+    [data-task=">"],
+    [data-task="b"],
+    [data-task="c"],
+    [data-task="d"],
+    [data-task="f"],
+    [data-task="i"],
+    [data-task="I"],
+    [data-task="k"],
+    [data-task="l"],
+    [data-task="n"],
+    [data-task="p"],
+    [data-task="S"],
+    [data-task="u"],
+    [data-task="="],
+    [data-task="+"],
+    [data-task="w"]
+  ) {
+    &:is(input):checked,
+    &:is(li) > input:checked,
+    &:is(li) > p > input:checked {
+      --checkbox-marker-color: transparent;
+      --checklist-done-color: var(--text-normal);
 
-    color: transparent;
-    border: none;
-    background-image: none;
-    background-color: currentColor;
-    mask-size: var(--checkbox-icon);
-    -webkit-mask-size: var(--checkbox-icon);
-    mask-position: 50% 50%;
-    -webkit-mask-position: 50% 50%;
-    mask-image: var(--checkbox-image);
-    -webkit-mask-image: var(--checkbox-image);
-    mask-repeat: no-repeat;
-    -webkit-mask-repeat: no-repeat;
+      color: transparent;
+      border: none;
+      background-image: none;
+      background-color: currentColor;
+      mask-position: 50% 50%;
+      -webkit-mask-position: 50% 50%;
+      mask-image: var(--checkbox-image);
+      -webkit-mask-image: var(--checkbox-image);
+      mask-repeat: no-repeat;
+      -webkit-mask-repeat: no-repeat;
+    }
   }
 
   /* [?] Question */
@@ -1124,7 +1064,6 @@ body:not(.disable-alternative-checkboxes) {
   .markdown-preview-view ul > li[data-task="-"].task-list-item.is-checked,
   li[data-task="-"].task-list-item.is-checked {
     color: var(--text-faint);
-    /* text-decoration: line-through solid var(--text-faint) 1px; */
   }
 
   /* [*] Star */

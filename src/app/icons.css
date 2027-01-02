@@ -50,7 +50,6 @@ body:not(.is-mobile) .clickable-icon.nav-action-button .svg-icon,
 body:not(.is-mobile) .sidebar-toggle-button .clickable-icon .svg-icon,
 body:not(.is-mobile) .workspace-tab-header-new-tab .clickable-icon .svg-icon,
 body:not(.is-mobile) .workspace-tab-header-tab-list .clickable-icon .svg-icon {
-  /* --icon-l: 20px; */
   --icon-size: var(--icon-l);
 }
 

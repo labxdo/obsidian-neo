@@ -20,26 +20,19 @@
   --base-55: hsl(var(--base-hue), var(--base-sat, 12%), 12%);
   --base-60: hsl(var(--base-hue), var(--base-sat, 16%), 9%);
 
-  --color-black: rgb(14 19 25);
-  --color-white: rgb(230 230 230);
   --color-muted: rgb(139 148 158);
   --color-cyan: rgb(82 183 213);
   --color-blue: rgb(122 176 247);
   --color-pink: rgb(255 151 207);
-  --color-teal: rgb(62 180 191);
   --color-green: rgb(34 208 162);
   --color-yellow: rgb(230 232 118);
   --color-orange: rgb(237 139 79);
   --color-red: rgb(219 75 75);
   --color-purple: rgb(149, 128, 255);
 
-  --color-black-rgb: 14, 19, 25;
-  --color-white-rgb: 230, 230, 230;
-  --color-muted-rgb: 139, 148, 158;
   --color-cyan-rgb: 82, 183, 213;
   --color-blue-rgb: 122, 162, 247;
   --color-pink-rgb: 250, 153, 205;
-  --color-teal-rgb: 62, 180, 191;
   --color-green-rgb: 34, 208, 162;
   --color-yellow-rgb: 224, 222, 113;
   --color-orange-rgb: 237, 139, 79;
@@ -100,33 +93,24 @@
   --base-55: hsl(var(--base-hue), var(--base-sat, 25%), 96%);
   --base-60: hsl(var(--base-hue), var(--base-sat, 15%), 98%);
 
-  --color-black: rgb(15, 20, 26);
-  --color-white: rgb(222, 222, 222);
   --color-muted: rgb(138, 147, 158);
   --color-cyan: rgb(61 155 184);
   --color-blue: rgb(86 128 219);
   --color-pink: rgb(212, 73, 147);
-  --color-teal: rgb(44, 174, 186);
   --color-green: rgb(14, 192, 67);
   --color-yellow: rgb(229, 199, 0);
   --color-orange: rgb(248, 119, 33);
   --color-red: rgb(250, 55, 62);
   --color-purple: rgb(111, 85, 241);
 
-  --color-black-rgb: 15, 20, 26;
-  --color-white-rgb: 222, 222, 222;
-  --color-muted-rgb: 138, 147, 158;
   --color-cyan-rgb: 61, 155, 184;
   --color-blue-rgb: 86, 128, 219;
   --color-pink-rgb: 212, 73, 147;
-  --color-teal-rgb: 44, 174, 186;
   --color-green-rgb: 14, 192, 67;
   --color-yellow-rgb: 229, 199, 0;
   --color-orange-rgb: 248, 119, 33;
   --color-red-rgb: 250, 55, 62;
   --color-purple-rgb: 111, 85, 241;
-
-  --inline-title-color: var(--base-05);
 
   --text-accent: hsl(var(--accent-h), 85%, 65%);
   --text-accent-hover: hsl(var(--accent-h), 60%, 45%);
